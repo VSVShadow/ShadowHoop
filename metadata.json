@@ -1,0 +1,6 @@
+{
+  "name": "Hardwood 5v5 — 3D Basketball",
+  "description": "A realistic 3D 5v5 basketball simulation where nine intelligent AI teammates and opponents compete alongside your controlled player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

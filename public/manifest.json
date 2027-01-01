@@ -1,0 +1,17 @@
+{
+  "name": "ShadowHoop — 3D 5v5 Basketball",
+  "short_name": "ShadowHoop",
+  "description": "A realistic 3D 5v5 basketball simulation where nine intelligent AI teammates and opponents compete alongside your controlled player.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "/assets/shadowhoop-icon.png",
+      "sizes": "690x659",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
